@@ -56,18 +56,18 @@
 
 ### 方式一：直接运行 exe（Windows）
 
-1. 从 [Releases](https://github.com/wmbolao/simplest-video-compressor/releases/latest) 下载 `视觉无损压缩.exe`
+1. 从 [Releases](https://github.com/wmbolao/simplest-video-compressor/releases/latest) 下载 `VisualLosslessCompress.exe`（即「视觉无损压缩」，下载后可自行改名）
 2. 从 [ffmpeg 官网构建](https://www.gyan.dev/ffmpeg/builds/) 下载 `ffmpeg-release-essentials.zip`，
    解压出 `ffmpeg.exe` 和 `ffprobe.exe`，放进程序旁边的 `bin` 文件夹：
 
 ```
-视觉无损压缩.exe
+VisualLosslessCompress.exe
 bin\
 ├─ ffmpeg.exe
 └─ ffprobe.exe
 ```
 
-3. 双击 `视觉无损压缩.exe`
+3. 双击 `VisualLosslessCompress.exe`
 
 **注意**：`bin` 文件夹必须和 exe 放在一起，单独拿走 exe 是跑不起来的。
 首次运行如果出现「Windows 已保护你的电脑」，点「更多信息 → 仍要运行」——
