@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller
+build/
+build*/
+dist/
+*.spec
+
+# ffmpeg binaries (not redistributed)
+bin/
+
+# runtime artifacts
+formats.txt
+*.log

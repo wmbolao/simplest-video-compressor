@@ -1,0 +1,2 @@
+# Only needed for building the executable. The app itself uses the standard library only.
+pyinstaller>=6.0
