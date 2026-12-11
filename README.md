@@ -199,7 +199,7 @@ simplest-video-compressor/
 └─ LICENSE
 ```
 
-单文件 800 行左右，没有第三方 Python 依赖，所有视频处理都调用 ffmpeg。
+单文件 700 行左右，没有第三方 Python 依赖，所有视频处理都调用 ffmpeg。
 
 ## 许可证
 
