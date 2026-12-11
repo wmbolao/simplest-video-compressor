@@ -56,8 +56,9 @@
 
 ### 方式一：直接运行 exe（Windows）
 
-1. 从 [ffmpeg 官网构建](https://www.gyan.dev/ffmpeg/builds/) 下载 `ffmpeg-release-essentials.zip`
-2. 解压出 `ffmpeg.exe` 和 `ffprobe.exe`，放进程序旁边的 `bin` 文件夹：
+1. 从 [Releases](https://github.com/wmbolao/simplest-video-compressor/releases/latest) 下载 `视觉无损压缩.exe`
+2. 从 [ffmpeg 官网构建](https://www.gyan.dev/ffmpeg/builds/) 下载 `ffmpeg-release-essentials.zip`，
+   解压出 `ffmpeg.exe` 和 `ffprobe.exe`，放进程序旁边的 `bin` 文件夹：
 
 ```
 视觉无损压缩.exe
