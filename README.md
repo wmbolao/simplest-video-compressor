@@ -1,4 +1,4 @@
-# 最简单的视频压缩器
+﻿# 最简单的视频压缩器
 
 > 一个按钮，一个格式选择，剩下的交给 VMAF。
 
@@ -80,7 +80,7 @@ bin\
 需要 Python 3.10+（自带 tkinter）和 ffmpeg：
 
 ```bash
-git clone https://github.com/<your-name>/simplest-video-compressor.git
+git clone https://github.com/wmbolao/simplest-video-compressor.git
 cd simplest-video-compressor
 
 # 把 ffmpeg.exe / ffprobe.exe 放进 ./bin
