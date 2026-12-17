@@ -54,10 +54,32 @@
 
 ## 快速开始
 
-### 方式一：直接运行 exe（Windows）
+### 方式一：下载整合包（Windows，推荐）
+
+到 [Releases](https://github.com/wmbolao/simplest-video-compressor/releases/latest) 下载
+`simplest-video-compressor-v1.0.0-win64.zip`（约 173 MB），解压后直接双击
+`VisualLosslessCompress.exe` 即可 —— **已内置 ffmpeg，不用再单独下载任何东西**。
+
+```
+simplest-video-compressor-v1.0.0-win64\
+├─ VisualLosslessCompress.exe
+├─ bin\
+│  ├─ ffmpeg.exe      # FFmpeg 9.0.2 full build（含 AV1 / VMAF / MP3）
+│  └─ ffprobe.exe
+├─ README.txt         # 三步上手
+├─ README.md          # 完整说明
+└─ licenses\          # FFmpeg 的 GPLv3 许可与来源说明
+```
+
+- 整合包内置的是 gyan.dev 的 FFmpeg 9.0.2 **full** build 原版，所以 H.264 / H.265 / AV1 / MP3 全部格式可用
+- `bin` 文件夹必须和 exe 放在一起，不能只把 exe 单独拿走
+- 首次运行如果出现「Windows 已保护你的电脑」，点「更多信息 → 仍要运行」——程序没有购买代码签名证书，属于正常提示
+- 程序优先使用 exe 同目录的 `bin\ffmpeg.exe`；删掉 `bin` 也会自动回退到系统 PATH / winget 安装的 ffmpeg
+
+### 方式二：只下载 exe（自己配 ffmpeg）
 
 1. 从 [Releases](https://github.com/wmbolao/simplest-video-compressor/releases/latest) 下载 `VisualLosslessCompress.exe`（即「视觉无损压缩」，下载后可自行改名）
-2. 从 [ffmpeg 官网构建](https://www.gyan.dev/ffmpeg/builds/) 下载 `ffmpeg-release-essentials.zip`，
+2. 从 [ffmpeg 官网构建](https://www.gyan.dev/ffmpeg/builds/) 下载 `ffmpeg-release-essentials.zip`（想用 AV1 需下载 **full** 版），
    解压出 `ffmpeg.exe` 和 `ffprobe.exe`，放进程序旁边的 `bin` 文件夹：
 
 ```
@@ -69,14 +91,7 @@ bin\
 
 3. 双击 `VisualLosslessCompress.exe`
 
-**注意**：`bin` 文件夹必须和 exe 放在一起，单独拿走 exe 是跑不起来的。
-首次运行如果出现「Windows 已保护你的电脑」，点「更多信息 → 仍要运行」——
-程序没有购买代码签名证书，属于正常提示。
-
-> 想用 AV1 的话需要下载 **full** 版 ffmpeg（essentials 版不含 libsvtav1），
-> 程序启动时会自动探测，缺少的编码器不会出现在格式列表里。
-
-### 方式二：从源码运行
+### 方式三：从源码运行
 
 需要 Python 3.10+（自带 tkinter）和 ffmpeg：
 
@@ -203,7 +218,10 @@ simplest-video-compressor/
 
 ## 许可证
 
-代码以 [MIT](LICENSE) 协议开源。
-
-本项目 **不包含** ffmpeg 二进制文件。ffmpeg 由 [FFmpeg 项目](https://ffmpeg.org/)
-提供，不同构建可能采用 GPL / LGPL 协议，使用和再分发前请阅读其许可条款。
+- 本程序代码以 [MIT](LICENSE) 协议开源。
+- **源码仓库不包含 ffmpeg 二进制**。Release 里的整合包附带了
+  [gyan.dev](https://www.gyan.dev/ffmpeg/builds/) 提供的 **FFmpeg 9.0.2 full build**
+  原版二进制（未做任何修改），该构建启用了 `--enable-gpl --enable-version3`，按
+  **GPLv3** 发布。许可全文和来源说明放在整合包的 `licenses\` 目录中。
+- 单独下载的 `VisualLosslessCompress.exe` 不含 ffmpeg。如果你自行分发 ffmpeg，
+  请遵守 [FFmpeg 的许可条款](https://ffmpeg.org/legal.html)。
